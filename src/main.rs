@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-differential-backup — CLI over full+diff snapshots.
 //!
 //! Commands:
