@@ -457,7 +457,7 @@ mod tests {
 
     #[test]
     fn full_then_diff_e2e() {
-        let _g = ENV_LOCK.lock().unwrap();
+        let _g = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let root = tmpdir("e2e");
         let src = root.join("src");
         let store = root.join("store");
@@ -527,7 +527,7 @@ mod tests {
 
     #[test]
     fn diff_requires_full() {
-        let _g = ENV_LOCK.lock().unwrap();
+        let _g = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let root = tmpdir("nofull");
         let src = root.join("src");
         fs::create_dir_all(&src).unwrap();
@@ -539,7 +539,7 @@ mod tests {
 
     #[test]
     fn carried_rows_point_at_full() {
-        let _g = ENV_LOCK.lock().unwrap();
+        let _g = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         let root = tmpdir("carry");
         let src = root.join("src");
         let store = root.join("store");
