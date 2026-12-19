@@ -1,6 +1,6 @@
 ---
 name: sigmaos-differential-backup-maintenance
-description: Maintain SigmaOS-differential-backup (system): Differential Backup
+description: "Maintain SigmaOS-differential-backup (system): Differential Backup"
 ---
 
 # SigmaOS-differential-backup Maintenance & Parity Skill
