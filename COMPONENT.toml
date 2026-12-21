@@ -7,7 +7,7 @@ description = "Differential Backup"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-differential-backup"]
 depends_on = []
 
 [maturity]
