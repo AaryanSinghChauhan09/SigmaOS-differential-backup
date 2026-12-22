@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Differential Backup
+- **Description:** Full + differential snapshots.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-differential-backup` · Version `0.1.0` · Kind `backup` · Category `Backup`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

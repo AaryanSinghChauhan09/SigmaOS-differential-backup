@@ -1,6 +1,6 @@
 # SigmaOS-differential-backup
 
-- **Description:** Differential Backup
+- **Description:** Full + differential snapshots.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~732 non-empty LOC
 - **Tests:** `tests/` present

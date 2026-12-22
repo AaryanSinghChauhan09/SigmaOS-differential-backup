@@ -1,6 +1,6 @@
 # SigmaOS-differential-backup Component Wiki
 
-Differential Backup
+Full + differential snapshots.
 
 ## Component contract
 
