@@ -4,7 +4,7 @@ Differential Backup
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-differential-backup`
 - **Maturity:** Implemented
 - **Language:** rust
 
